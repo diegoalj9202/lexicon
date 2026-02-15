@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #221d10;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+.glass-panel {
+    background: rgba(34, 29, 16, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(181, 139, 13, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.ios-status-bar {
+    height: 47px;
+}
+
+.ios-home-indicator {
+    height: 5px;
+    width: 135px;
+    background-color: white;
+    border-radius: 100px;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+    opacity: 0.8;
+    z-index: 50;
+}
+
+/* Scrollbar hiding */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
